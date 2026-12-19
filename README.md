@@ -1,18 +1,40 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=210&section=header&text=Priyanshu%20Rana&fontSize=46&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Backend%20%7C%20Blockchain&descFontSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Priyanshu Rana — Software Developer" />
-<p>
-    <a href="https://www.linkedin.com/in/priyanshu-gautam-35312a289/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://x.com/PixelSect"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-    <a href="https://github.com/prynxrana"><img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=220&section=header&text=Priyanshu%20Rana&fontSize=46&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Backend%20%7C%20Blockchain&descFontSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Priyanshu Rana header" />
+<a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Software+Developer;AI+%26+LLM+Application+Development;Backend+Systems+%26+APIs;Blockchain+%26+Web3+Technology" alt="Animated role text" />
+  </a>
+  <br />
+  <a href="https://www.linkedin.com/in/priyanshu-gautam-35312a289/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/PixelSect"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://github.com/prynxrana"><img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
-About
-I'm Priyanshu Rana, an engineering student focused on software development, AI engineering, backend systems, and blockchain technology.
-I enjoy turning ideas into practical software — from backend services and AI-powered applications to tools built around emerging technologies.
-Focus: Software Engineering · AI Applications · Backend Development · Blockchain
-Core languages: Java · Python · TypeScript · SQL
-Interests: LLM applications, scalable systems, developer tools, and decentralized technologies
-Connect: LinkedIn (https://www.linkedin.com/in/priyanshu-gautam-35312a289/) · X (https://x.com/PixelSect)
+About Me
+<table>
+  <tr>
+    <td><b>Name</b></td>
+    <td>Priyanshu Rana</td>
+  </tr>
+  <tr>
+    <td><b>Role</b></td>
+    <td>Software Developer · Engineering Student</td>
+  </tr>
+  <tr>
+    <td><b>Focus</b></td>
+    <td>AI Engineering · Backend Development · Blockchain</td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>Java · Python · TypeScript · SQL</td>
+  </tr>
+  <tr>
+    <td><b>Interests</b></td>
+    <td>LLM Applications · Scalable Systems · Web3 · Developer Tools</td>
+  </tr>
+  <tr>
+    <td><b>Approach</b></td>
+    <td>Build practical solutions, explore new technologies, and keep improving.</td>
+  </tr>
+</table>
 Technical Skills
 Programming
 <p>
@@ -64,6 +86,6 @@ GitHub Statistics
   </a>
 </div>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=100&section=footer" width="100%" alt="Footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=110&section=footer" width="100%" alt="Footer banner" />
   <p><i>Building useful things. Improving through every project.</i></p>
 </div>
