@@ -17,6 +17,7 @@ stack: Java, Python, TypeScript, SQL, Node.js, FastAPI, PostgreSQL, Solidity
 currently_focused_on: AI-integrated products, Web3 engineering, Developer Tooling
 passions: Clean Code, Scalable Architecture, Automation, Decentralized Systems
 quote: "Building useful things. Improving through every project."
+
 🛠️ Tech Stack & Arsenal
 💻 Programming
 <p>
