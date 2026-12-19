@@ -1,24 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=220&section=header&text=Priyanshu%20Rana&fontSize=46&fontAlignY=38&desc=Full%20Stack%20AI%20Developer%20%7C%20Web3%20Developer&descFontSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Priyanshu Rana header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:0EA5E9,100:2563EB&height=230&section=header&text=Hi%20there%2C%20I'm%20Priyanshu&fontSize=44&fontAlignY=36&desc=Full%20Stack%20AI%20Developer%20%7C%20Web3%20Developer&descFontSize=18&descAlignY=58&fontColor=ffffff" width="100%" alt="Priyanshu Rana header" />
 <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Full+Stack+AI+Developer;Web3+%26+Smart+Contract+Developer;LLM+Application+Engineering;Scalable+Backend+Systems+%26+APIs" alt="Animated role text" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=AI-first+and+API-driven+engineering;Scalable+backend+systems+%26+LLM+applications;Smart+contracts+%26+decentralized+products" alt="Animated tagline" />
   </a>
-  <br />
-  <a href="https://www.linkedin.com/in/priyanshu-gautam-35312a289/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/PixelSect"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://github.com/prynxrana"><img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <br /><br />
+  <a href="https://www.linkedin.com/in/priyanshu-gautam-35312a289/"><img src="https://img.shields.io/badge/LINKEDIN-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/PixelSect"><img src="https://img.shields.io/badge/TWITTER-111827?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/prynxrana"><img src="https://img.shields.io/badge/GITHUB-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 About Me
-I'm Priyanshu Rana, a Full Stack AI Developer and Web3 Developer who enjoys turning ideas into reliable, production-minded products. I build end-to-end applications, from clean APIs and databases to AI-powered features and decentralized systems.
-My work sits at the intersection of artificial intelligence, scalable backend engineering, and blockchain technology. I care about writing maintainable code, designing systems that hold up as they grow, and learning new tools by shipping real projects with them.
-What I do
-Full Stack Development: designing and building web applications with robust APIs and well-structured databases
-AI & LLM Engineering: creating LLM-powered applications, intelligent workflows, and AI-driven features
-Web3 Development: writing Solidity smart contracts and building decentralized applications on Ethereum
-Backend Systems: developing scalable, secure services with Node.js, FastAPI, and SQL databases
-Core stack: Java · Python · TypeScript · SQL · Node.js · FastAPI · PostgreSQL · Solidity
-Currently focused on: building AI-integrated products, deepening my Web3 expertise, and contributing to developer tooling.
-Technical Skills
+name: Priyanshu Rana
+role: Full Stack AI Developer, Web3 Developer
+focus: Backend Systems, LLM Applications, Smart Contracts & Scalable APIs
+stack: Java, Python, TypeScript, SQL, Node.js, FastAPI, PostgreSQL, Solidity
+currently_focused_on: AI-integrated products, Web3 engineering, Developer Tooling
+passions: Clean Code, Scalable Architecture, Automation, Decentralized Systems
+approach: Build practical solutions, ship consistently, and keep improving.
+Tech Stack
 Programming
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -69,6 +68,6 @@ GitHub Statistics
   </a>
 </div>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:4F46E5,100:06B6D4&height=110&section=footer" width="100%" alt="Footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:0EA5E9,100:2563EB&height=110&section=footer" width="100%" alt="Footer banner" />
   <p><i>Building intelligent, decentralized, and scalable software.</i></p>
 </div>
