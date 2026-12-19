@@ -9,6 +9,8 @@
   <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/prynxrana"><img src="https://img.shields.io/badge/GITHUB-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
+
+
 🚀 About Me
 name: Priyanshu Rana
 role: Full Stack AI Developer, Web3 Developer
@@ -18,7 +20,9 @@ currently_focused_on: AI-integrated products, Web3 engineering, Developer Toolin
 passions: Clean Code, Scalable Architecture, Automation, Decentralized Systems
 quote: "Building useful things. Improving through every project."
 
+
 🛠️ Tech Stack & Arsenal
+
 💻 Programming
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
